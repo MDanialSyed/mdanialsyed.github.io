@@ -7,11 +7,11 @@
     "url": "https://www.pbs.gov.pk/price-statistics/"
   },
   {
-    "when": "Dec (date TBC)",
+    "when": "11 Dec",
     "event": "IMF Executive Board: fourth EFF review",
-    "note": "Expected in the second week; releases about $1.2bn if approved",
-    "source": "The Nation: IMF Board in December",
-    "url": "https://www.nation.com.pk/08-Nov-2026/imf-consider-approving-dollar-1-2b-disbursement-pakistan-next-month"
+    "note": "Also covers the Article IV consultation; releases about $1.21bn if approved",
+    "source": "Nukta: IMF Board on 11 Dec",
+    "url": "https://nukta.com/imf-schedules-pakistan-loan-programme-review"
   },
   {
     "when": "14 Dec",
@@ -26,6 +26,13 @@
     "note": "October's figure came out on 17 Nov",
     "source": "Business Recorder: current account, Oct 2026",
     "url": "https://www.brecorder.com/news/40449346/pakistan-posts-39mn-current-account-surplus-in-oct-2026"
+  },
+  {
+    "when": "16 Dec",
+    "event": "Next PIB auction (SBP)",
+    "note": "The 4 Nov auction set the 10-year cut-off at 12.85%",
+    "source": "SBP: PIB auction cut-off yields",
+    "url": "https://www.sbp.org.pk/ecodata/Pakinvestbonds.pdf"
   },
   {
     "when": "Thursdays",

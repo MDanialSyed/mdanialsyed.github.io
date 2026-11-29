@@ -59,9 +59,25 @@
     "label": "6 Nov 2026",
     "sbp_bn": 21.57,
     "kind": "Actual",
-    "note": "Latest week",
+    "note": "Weekly reading",
     "source": "Business Recorder: SBP reserves, 6 Nov",
     "url": "https://www.brecorder.com/news/40448606/sbp-held-foreign-exchange-reserves-rise-11-million-to-2157-billion"
+  },
+  {
+    "label": "13 Nov 2026",
+    "sbp_bn": 21.59,
+    "kind": "Actual",
+    "note": "Weekly reading",
+    "source": "Trade Chronicle: SBP reserves, 13 Nov",
+    "url": "https://tradechronicle.com/sbps-fx-reserves-increased-by-us-15-million/"
+  },
+  {
+    "label": "20 Nov 2026",
+    "sbp_bn": 21.6,
+    "kind": "Actual",
+    "note": "Latest week",
+    "source": "Dunya News: SBP reserves, 20 Nov",
+    "url": "https://dunyanews.tv/en/Business/985088--sbp-reserves-rise-8-million-to-216-billion-in-week-ended-nov-20"
   },
   {
     "label": "Dec 2026",

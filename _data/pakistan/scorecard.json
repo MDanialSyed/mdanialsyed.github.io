@@ -11,11 +11,11 @@
   },
   {
     "item": "SBP reserves",
-    "latest": "$21.57bn (6 Nov)",
+    "latest": "$21.60bn (20 Nov)",
     "target": "$23bn by end-Dec 2026",
     "status": "Short of goal",
     "tone": "warn",
-    "note": "Up $11m in the latest week",
+    "note": "Up $8m in the latest week",
     "source": "Mettis Global: SBP Governor's press conference, 26 Oct",
     "url": "https://mettisglobal.news/SBP-sees-forex-reserves-at-25bn-by-June-2027-64519"
   },
@@ -65,8 +65,8 @@
     "target": "Board approval of 4th review",
     "status": "Pending",
     "tone": "warn",
-    "note": "About $1.2bn to follow approval; Board expected in December",
-    "source": "The Nation: IMF Board in December",
-    "url": "https://www.nation.com.pk/08-Nov-2026/imf-consider-approving-dollar-1-2b-disbursement-pakistan-next-month"
+    "note": "About $1.21bn to follow approval; Board meeting scheduled for 11 Dec",
+    "source": "Nukta: IMF Board on 11 Dec",
+    "url": "https://nukta.com/imf-schedules-pakistan-loan-programme-review"
   }
 ]

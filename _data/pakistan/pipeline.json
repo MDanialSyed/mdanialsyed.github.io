@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-18T15:59:46Z",
-  "run_id": "20261118T155946Z",
+  "generated_at": "2026-12-04T04:41:52Z",
+  "run_id": "20261204T044152Z",
   "pipeline_version": "0.1.0",
-  "code_version": "d5ede78",
+  "code_version": "8bd38c2+local-changes",
   "indicators": {
     "cpi_yoy": {
       "key": "cpi_yoy",
       "label": "CPI inflation, national (y/y)",
       "unit": "percent",
-      "value": 9.6,
-      "display": "9.6%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 9.7,
+      "display": "9.7%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -20,54 +20,54 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:06Z",
-      "context": "10.3% in Sep; 6.2% a year earlier",
+      "retrieved_at": "2026-12-04T03:37:35Z",
+      "context": "9.6% in Oct; 6.1% a year earlier",
       "inputs": [
         {
           "series": "sbp_cpi_yoy_national",
           "code": "TS_GP_PT_CPI_M.P00011516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 9.6,
-          "retrieved_at": "2026-11-06T02:30:06Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00011516.csv",
-          "sha256": "d594f0a015c9c41c7c6a3d82860fa32a95860b1f6d33546ad9a2fc13a89c32aa"
+          "period": "2026-11",
+          "value": 9.7,
+          "retrieved_at": "2026-12-04T03:37:35Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00011516.csv",
+          "sha256": "2324f3ea472cb3adbbe120a9035da2cc05e0315e74dd25bd7fb537891ac1a9a8"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 10.3,
-          "display": "10.3%",
-          "period": "2026-09",
+          "value": 9.6,
+          "display": "9.6%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_cpi_yoy_national",
               "code": "TS_GP_PT_CPI_M.P00011516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 10.3,
-              "retrieved_at": "2026-10-30T14:44:06Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00011516.csv",
-              "sha256": "3dfcd25e1d49b71e234adb6794ab4a1fe65adbf2c3506195af0cb3d76e7b98a7"
+              "period": "2026-10",
+              "value": 9.6,
+              "retrieved_at": "2026-11-06T02:30:06Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00011516.csv",
+              "sha256": "d594f0a015c9c41c7c6a3d82860fa32a95860b1f6d33546ad9a2fc13a89c32aa"
             }
           ]
         },
         {
           "kind": "year_ago",
-          "value": 6.2,
-          "display": "6.2%",
-          "period": "2025-10",
+          "value": 6.1,
+          "display": "6.1%",
+          "period": "2025-11",
           "inputs": [
             {
               "series": "sbp_cpi_yoy_national",
               "code": "TS_GP_PT_CPI_M.P00011516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2025-10",
-              "value": 6.2,
+              "period": "2025-11",
+              "value": 6.1,
               "retrieved_at": "2026-10-30T14:44:06Z",
               "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00011516.csv",
               "sha256": "3dfcd25e1d49b71e234adb6794ab4a1fe65adbf2c3506195af0cb3d76e7b98a7"
@@ -252,10 +252,10 @@
       "key": "repo_on",
       "label": "Overnight repo, weighted average",
       "unit": "percent",
-      "value": 12.48,
-      "display": "12.48%",
-      "period": "2026-11-17",
-      "period_label": "17 Nov 2026",
+      "value": 12.07,
+      "display": "12.07%",
+      "period": "2026-12-02",
+      "period_label": "2 Dec 2026",
       "status": "official",
       "frequency": "daily",
       "publisher": "State Bank of Pakistan",
@@ -264,38 +264,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-18T15:48:22Z",
-      "context": "12.26% on 16 Nov",
+      "retrieved_at": "2026-12-04T03:37:39Z",
+      "context": "12.36% on 1 Dec",
       "inputs": [
         {
           "series": "sbp_repo_rate",
           "code": "TS_GP_IR_REPOMR_D.ORR",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-11-17",
-          "value": 12.48,
-          "retrieved_at": "2026-11-18T15:48:22Z",
-          "file": "raw/sbp_easydata/2026-11-18/TS_GP_IR_REPOMR_D.ORR.csv",
-          "sha256": "b4a50fc99c65984ccd7f2650ef3311485e00f3bd1c0849183f42139f0e8f31a1"
+          "period": "2026-12-02",
+          "value": 12.07,
+          "retrieved_at": "2026-12-04T03:37:39Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_IR_REPOMR_D.ORR.csv",
+          "sha256": "d73633aa1891a2ddd798d6f031269ba4f6a3585a23ffd01f81159af99f69b122"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 12.26,
-          "display": "12.26%",
-          "period": "2026-11-16",
+          "value": 12.36,
+          "display": "12.36%",
+          "period": "2026-12-01",
           "inputs": [
             {
               "series": "sbp_repo_rate",
               "code": "TS_GP_IR_REPOMR_D.ORR",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-11-16",
-              "value": 12.26,
-              "retrieved_at": "2026-11-18T15:48:22Z",
-              "file": "raw/sbp_easydata/2026-11-18/TS_GP_IR_REPOMR_D.ORR.csv",
-              "sha256": "b4a50fc99c65984ccd7f2650ef3311485e00f3bd1c0849183f42139f0e8f31a1"
+              "period": "2026-12-01",
+              "value": 12.36,
+              "retrieved_at": "2026-12-04T03:37:39Z",
+              "file": "raw/sbp_easydata/2026-12-04/TS_GP_IR_REPOMR_D.ORR.csv",
+              "sha256": "d73633aa1891a2ddd798d6f031269ba4f6a3585a23ffd01f81159af99f69b122"
             }
           ]
         }
@@ -305,10 +305,10 @@
       "key": "cpi_mom",
       "label": "CPI, month on month",
       "unit": "percent",
-      "value": 1.1,
-      "display": "+1.1%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 0.5,
+      "display": "+0.5%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -317,38 +317,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:17Z",
-      "context": "+1.3% in Sep",
+      "retrieved_at": "2026-12-04T03:49:09Z",
+      "context": "+1.1% in Oct",
       "inputs": [
         {
           "series": "sbp_cpi_mom_national",
           "code": "TS_GP_PT_CPI_M.P00461516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 1.1,
-          "retrieved_at": "2026-11-06T02:30:17Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00461516.csv",
-          "sha256": "11628113d983181409a25b1b5e0d0b7d065bb1d9aa23ef08e9ba34bfe42fdcb5"
+          "period": "2026-11",
+          "value": 0.5,
+          "retrieved_at": "2026-12-04T03:49:09Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00461516.csv",
+          "sha256": "e25a86f7e9a4a437035430a3c33f82f01e11a57309fbddd4ecc55b899d68fa68"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 1.3,
-          "display": "+1.3%",
-          "period": "2026-09",
+          "value": 1.1,
+          "display": "+1.1%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_cpi_mom_national",
               "code": "TS_GP_PT_CPI_M.P00461516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 1.3,
-              "retrieved_at": "2026-10-30T18:48:54Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00461516.csv",
-              "sha256": "19fe00aa73fbaa89d2116c42bc6ce054b9017c64dcb835b6d04123233a6a98b4"
+              "period": "2026-10",
+              "value": 1.1,
+              "retrieved_at": "2026-11-06T02:30:17Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00461516.csv",
+              "sha256": "11628113d983181409a25b1b5e0d0b7d065bb1d9aa23ef08e9ba34bfe42fdcb5"
             }
           ]
         }
@@ -358,10 +358,10 @@
       "key": "cpi_fytd",
       "label": "CPI average, fiscal year to date (y/y)",
       "unit": "percent",
-      "value": 10.05,
-      "display": "10.1%",
-      "period": "2026-10",
-      "period_label": "Jul–Oct FY27",
+      "value": 9.99,
+      "display": "10.0%",
+      "period": "2026-11",
+      "period_label": "Jul–Nov FY27",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -370,35 +370,35 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:19Z",
-      "context": "4.8% a year earlier",
+      "retrieved_at": "2026-12-04T03:49:11Z",
+      "context": "5.1% a year earlier",
       "inputs": [
         {
           "series": "sbp_cpi_pa_national",
           "code": "TS_GP_PT_CPI_M.P00311516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 10.05,
-          "retrieved_at": "2026-11-06T02:30:19Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00311516.csv",
-          "sha256": "d155cc012b1c8353cd963b7877fa7cff15149b2a4d047ce7786cd977eb57e76b"
+          "period": "2026-11",
+          "value": 9.99,
+          "retrieved_at": "2026-12-04T03:49:11Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00311516.csv",
+          "sha256": "cebcf7b8edca324dc70cf1acb9a01fca7081ff064b3b919a5e912422d1a390f1"
         }
       ],
       "context_items": [
         {
           "kind": "year_ago",
-          "value": 4.8,
-          "display": "4.8%",
-          "period": "2025-10",
+          "value": 5.1,
+          "display": "5.1%",
+          "period": "2025-11",
           "inputs": [
             {
               "series": "sbp_cpi_pa_national",
               "code": "TS_GP_PT_CPI_M.P00311516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2025-10",
-              "value": 4.8,
+              "period": "2025-11",
+              "value": 5.1,
               "retrieved_at": "2026-10-30T18:48:56Z",
               "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00311516.csv",
               "sha256": "cf4baf49f9bd43e016102a05a7c8c997d91721c47f1caa1b5037f9952abd125c"
@@ -411,10 +411,10 @@
       "key": "cpi_urban",
       "label": "Urban CPI (y/y)",
       "unit": "percent",
-      "value": 9.5,
-      "display": "9.5%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 9.3,
+      "display": "9.3%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -423,38 +423,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:20Z",
-      "context": "10.1% in Sep",
+      "retrieved_at": "2026-12-04T03:49:12Z",
+      "context": "9.5% in Oct",
       "inputs": [
         {
           "series": "sbp_cpi_yoy_urban",
           "code": "TS_GP_PT_CPI_M.P00021516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 9.5,
-          "retrieved_at": "2026-11-06T02:30:20Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00021516.csv",
-          "sha256": "7a65f674dfe734ebf97c1e91323e0ace93002392a11bc60d7ec73627bbfea32b"
+          "period": "2026-11",
+          "value": 9.3,
+          "retrieved_at": "2026-12-04T03:49:12Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00021516.csv",
+          "sha256": "217e5efbafa3d4e9ca45c41aeecc672715cb6780caf754cef6011f7a344924ed"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 10.1,
-          "display": "10.1%",
-          "period": "2026-09",
+          "value": 9.5,
+          "display": "9.5%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_cpi_yoy_urban",
               "code": "TS_GP_PT_CPI_M.P00021516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 10.1,
-              "retrieved_at": "2026-10-30T18:48:57Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00021516.csv",
-              "sha256": "5b838d1aa5a612695c9f17bea57ba00f1ca407e7a0155564c7f0f0aaa8786f56"
+              "period": "2026-10",
+              "value": 9.5,
+              "retrieved_at": "2026-11-06T02:30:20Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00021516.csv",
+              "sha256": "7a65f674dfe734ebf97c1e91323e0ace93002392a11bc60d7ec73627bbfea32b"
             }
           ]
         }
@@ -464,10 +464,10 @@
       "key": "cpi_rural",
       "label": "Rural CPI (y/y)",
       "unit": "percent",
-      "value": 9.8,
-      "display": "9.8%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 10.4,
+      "display": "10.4%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -476,38 +476,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:21Z",
-      "context": "10.5% in Sep",
+      "retrieved_at": "2026-12-04T03:49:13Z",
+      "context": "9.8% in Oct",
       "inputs": [
         {
           "series": "sbp_cpi_yoy_rural",
           "code": "TS_GP_PT_CPI_M.P00031516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 9.8,
-          "retrieved_at": "2026-11-06T02:30:21Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00031516.csv",
-          "sha256": "4314c719d42066a52ddcba1dd97dee93bf0c4f19fa80eafaf8770f8f9d05de3f"
+          "period": "2026-11",
+          "value": 10.4,
+          "retrieved_at": "2026-12-04T03:49:13Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00031516.csv",
+          "sha256": "d3dc9a6b07f415e9ebf25768906cc93df563b6897bfe5bd7ea9cb787986ed6fd"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 10.5,
-          "display": "10.5%",
-          "period": "2026-09",
+          "value": 9.8,
+          "display": "9.8%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_cpi_yoy_rural",
               "code": "TS_GP_PT_CPI_M.P00031516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 10.5,
-              "retrieved_at": "2026-10-30T18:48:58Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00031516.csv",
-              "sha256": "bb961c101f08dce7296f2d7116b34fdc9109deb218da5b00b43fa566e9cb81f4"
+              "period": "2026-10",
+              "value": 9.8,
+              "retrieved_at": "2026-11-06T02:30:21Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00031516.csv",
+              "sha256": "4314c719d42066a52ddcba1dd97dee93bf0c4f19fa80eafaf8770f8f9d05de3f"
             }
           ]
         }
@@ -517,10 +517,10 @@
       "key": "core_urban",
       "label": "Core, urban non-food non-energy (y/y)",
       "unit": "percent",
-      "value": 7.8,
-      "display": "7.8%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 7.6,
+      "display": "7.6%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -529,38 +529,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:25Z",
-      "context": "8.6% in Sep",
+      "retrieved_at": "2026-12-04T03:49:17Z",
+      "context": "7.8% in Oct",
       "inputs": [
         {
           "series": "sbp_core_urban",
           "code": "TS_GP_PT_CPI_M.P00121516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 7.8,
-          "retrieved_at": "2026-11-06T02:30:25Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00121516.csv",
-          "sha256": "4d6e4aba4b6fa979cb78f66e25261e404433de546fd04b58f5e6329f9e238f46"
+          "period": "2026-11",
+          "value": 7.6,
+          "retrieved_at": "2026-12-04T03:49:17Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00121516.csv",
+          "sha256": "101964d3b7c0231306786f38fc681f9b728e038ce643feb2382eafb49e00354b"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 8.6,
-          "display": "8.6%",
-          "period": "2026-09",
+          "value": 7.8,
+          "display": "7.8%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_core_urban",
               "code": "TS_GP_PT_CPI_M.P00121516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 8.6,
-              "retrieved_at": "2026-10-30T18:49:02Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00121516.csv",
-              "sha256": "27d4db4ed2a1f0df9002d2acaad50f80b5d5a496534e77984452fbcb8430acf0"
+              "period": "2026-10",
+              "value": 7.8,
+              "retrieved_at": "2026-11-06T02:30:25Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00121516.csv",
+              "sha256": "4d6e4aba4b6fa979cb78f66e25261e404433de546fd04b58f5e6329f9e238f46"
             }
           ]
         }
@@ -570,10 +570,10 @@
       "key": "core_rural",
       "label": "Core, rural non-food non-energy (y/y)",
       "unit": "percent",
-      "value": 7.1,
-      "display": "7.1%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 6.8,
+      "display": "6.8%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -582,38 +582,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:26Z",
-      "context": "8.1% in Sep",
+      "retrieved_at": "2026-12-04T03:49:18Z",
+      "context": "7.1% in Oct",
       "inputs": [
         {
           "series": "sbp_core_rural",
           "code": "TS_GP_PT_CPI_M.P00131516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 7.1,
-          "retrieved_at": "2026-11-06T02:30:26Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00131516.csv",
-          "sha256": "df88767f4e03f271a54ca5d72d6bd694906c9d2de74e5f378ad90b73d6233079"
+          "period": "2026-11",
+          "value": 6.8,
+          "retrieved_at": "2026-12-04T03:49:18Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00131516.csv",
+          "sha256": "09d4a0733bbb0230e77f0ccfeb2df667c5fb489603a424078486ac4d3c3769ce"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 8.1,
-          "display": "8.1%",
-          "period": "2026-09",
+          "value": 7.1,
+          "display": "7.1%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_core_rural",
               "code": "TS_GP_PT_CPI_M.P00131516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 8.1,
-              "retrieved_at": "2026-10-30T18:49:04Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00131516.csv",
-              "sha256": "3954f06c90cf401ebdba7bbb7ece48e09c7fee108e03c02fb563312921eb418e"
+              "period": "2026-10",
+              "value": 7.1,
+              "retrieved_at": "2026-11-06T02:30:26Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00131516.csv",
+              "sha256": "df88767f4e03f271a54ca5d72d6bd694906c9d2de74e5f378ad90b73d6233079"
             }
           ]
         }
@@ -623,10 +623,10 @@
       "key": "trim_urban",
       "label": "Core, urban 20% trimmed mean (y/y)",
       "unit": "percent",
-      "value": 8.5,
-      "display": "8.5%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 8.2,
+      "display": "8.2%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -635,38 +635,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:27Z",
-      "context": "9.4% in Sep",
+      "retrieved_at": "2026-12-04T03:49:19Z",
+      "context": "8.5% in Oct",
       "inputs": [
         {
           "series": "sbp_trim_urban",
           "code": "TS_GP_PT_CPI_M.P00141516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 8.5,
-          "retrieved_at": "2026-11-06T02:30:27Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00141516.csv",
-          "sha256": "bb89b623a698b12eda817637ebe21bf51374e830ccd4669a99f168a0dcc89855"
+          "period": "2026-11",
+          "value": 8.2,
+          "retrieved_at": "2026-12-04T03:49:19Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00141516.csv",
+          "sha256": "920300f635639689c0750869a5efecbf0e7135ec7b82ef8b14990048add04817"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 9.4,
-          "display": "9.4%",
-          "period": "2026-09",
+          "value": 8.5,
+          "display": "8.5%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_trim_urban",
               "code": "TS_GP_PT_CPI_M.P00141516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 9.4,
-              "retrieved_at": "2026-10-30T18:49:05Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00141516.csv",
-              "sha256": "cb9d046b31ec69936ffd06f698ac64dacc4664eec6963004b4fedadf46f6f537"
+              "period": "2026-10",
+              "value": 8.5,
+              "retrieved_at": "2026-11-06T02:30:27Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00141516.csv",
+              "sha256": "bb89b623a698b12eda817637ebe21bf51374e830ccd4669a99f168a0dcc89855"
             }
           ]
         }
@@ -676,10 +676,10 @@
       "key": "food_urban",
       "label": "Food inflation, urban (y/y)",
       "unit": "percent",
-      "value": 7.8,
-      "display": "7.8%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 8.7,
+      "display": "8.7%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -688,38 +688,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:22Z",
-      "context": "8.1% in Sep",
+      "retrieved_at": "2026-12-04T03:49:14Z",
+      "context": "7.8% in Oct",
       "inputs": [
         {
           "series": "sbp_food_yoy_urban",
           "code": "TS_GP_PT_CPI_M.P00041516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 7.8,
-          "retrieved_at": "2026-11-06T02:30:22Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00041516.csv",
-          "sha256": "b1e18e7780791bf4b495b358e49394f476fc555d037fd3994f6753a02152e237"
+          "period": "2026-11",
+          "value": 8.7,
+          "retrieved_at": "2026-12-04T03:49:14Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00041516.csv",
+          "sha256": "f38f19b4ca05b5dadb2a932fbd6ee5a6462d0823b2a17fd7aa9bbdf04e1a3c9e"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 8.1,
-          "display": "8.1%",
-          "period": "2026-09",
+          "value": 7.8,
+          "display": "7.8%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_food_yoy_urban",
               "code": "TS_GP_PT_CPI_M.P00041516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 8.1,
-              "retrieved_at": "2026-10-30T18:48:59Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00041516.csv",
-              "sha256": "97a56d12ae9f9904c476a9ffb2719216ce2ebb03710d22b5e3cdd48165c919d2"
+              "period": "2026-10",
+              "value": 7.8,
+              "retrieved_at": "2026-11-06T02:30:22Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00041516.csv",
+              "sha256": "b1e18e7780791bf4b495b358e49394f476fc555d037fd3994f6753a02152e237"
             }
           ]
         }
@@ -729,10 +729,10 @@
       "key": "wpi",
       "label": "Wholesale prices, WPI (y/y)",
       "unit": "percent",
-      "value": 13.8,
-      "display": "13.8%",
-      "period": "2026-10",
-      "period_label": "Oct 2026",
+      "value": 13.0,
+      "display": "13.0%",
+      "period": "2026-11",
+      "period_label": "Nov 2026",
       "status": "official",
       "frequency": "monthly",
       "publisher": "State Bank of Pakistan",
@@ -741,38 +741,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:24Z",
-      "context": "13.3% in Sep",
+      "retrieved_at": "2026-12-04T03:49:16Z",
+      "context": "13.8% in Oct",
       "inputs": [
         {
           "series": "sbp_wpi_yoy",
           "code": "TS_GP_PT_CPI_M.P00081516",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10",
-          "value": 13.8,
-          "retrieved_at": "2026-11-06T02:30:24Z",
-          "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00081516.csv",
-          "sha256": "b9bc1adee74548c0fb0eb1cfe5b4a4d06190c292947f6b5a009e801378471c11"
+          "period": "2026-11",
+          "value": 13.0,
+          "retrieved_at": "2026-12-04T03:49:16Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00081516.csv",
+          "sha256": "7de914006bc84f28454b020c4b595aebe20797fa3fcc51bac4dc45b1f5378099"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 13.3,
-          "display": "13.3%",
-          "period": "2026-09",
+          "value": 13.8,
+          "display": "13.8%",
+          "period": "2026-10",
           "inputs": [
             {
               "series": "sbp_wpi_yoy",
               "code": "TS_GP_PT_CPI_M.P00081516",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09",
-              "value": 13.3,
-              "retrieved_at": "2026-10-30T18:49:01Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_PT_CPI_M.P00081516.csv",
-              "sha256": "db5365d1c95bae53d2697b040a3bac46ff0489ca65238f4696f415bc1cce2abd"
+              "period": "2026-10",
+              "value": 13.8,
+              "retrieved_at": "2026-11-06T02:30:24Z",
+              "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00081516.csv",
+              "sha256": "b9bc1adee74548c0fb0eb1cfe5b4a4d06190c292947f6b5a009e801378471c11"
             }
           ]
         }
@@ -831,14 +831,67 @@
         }
       ]
     },
+    "tbill_12m": {
+      "key": "tbill_12m",
+      "label": "12-month T-bill, auction cut-off",
+      "unit": "percent",
+      "value": 12.52,
+      "display": "12.52%",
+      "period": "2026-11-25",
+      "period_label": "25 Nov 2026",
+      "status": "official",
+      "frequency": "as-needed",
+      "publisher": "State Bank of Pakistan",
+      "dataset": "EasyData",
+      "series_code": "TS_GP_BAM_SIRTBIL_AH.TB0030",
+      "source_url": "https://easydata.sbp.org.pk/",
+      "calc": "as_published@1",
+      "calc_note": "",
+      "retrieved_at": "2026-12-04T03:49:22Z",
+      "context": "12.41% on 11 Nov",
+      "inputs": [
+        {
+          "series": "sbp_tbill_12m",
+          "code": "TS_GP_BAM_SIRTBIL_AH.TB0030",
+          "publisher": "State Bank of Pakistan",
+          "dataset": "EasyData",
+          "period": "2026-11-25",
+          "value": 12.52,
+          "retrieved_at": "2026-12-04T03:49:22Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRTBIL_AH.TB0030.csv",
+          "sha256": "1944e76bf5d00a67a960196fab2de7898e216e9e9b5991f6293e627a0cab91a6"
+        }
+      ],
+      "context_items": [
+        {
+          "kind": "previous",
+          "value": 12.41,
+          "display": "12.41%",
+          "period": "2026-11-11",
+          "inputs": [
+            {
+              "series": "sbp_tbill_12m",
+              "code": "TS_GP_BAM_SIRTBIL_AH.TB0030",
+              "publisher": "State Bank of Pakistan",
+              "dataset": "EasyData",
+              "period": "2026-11-11",
+              "value": 12.41,
+              "retrieved_at": "2026-12-04T03:49:22Z",
+              "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRTBIL_AH.TB0030.csv",
+              "sha256": "1944e76bf5d00a67a960196fab2de7898e216e9e9b5991f6293e627a0cab91a6"
+            }
+          ]
+        }
+      ]
+    },
     "pib_10y": {
       "key": "pib_10y",
       "label": "10-year PIB, auction cut-off",
       "unit": "percent",
       "value": 12.85,
       "display": "12.85%",
-      "period": "2026-10-07",
-      "period_label": "7 Oct 2026",
+      "period": "2026-11-04",
+      "period_label": "4 Nov 2026",
       "status": "official",
       "frequency": "as-needed",
       "publisher": "State Bank of Pakistan",
@@ -847,35 +900,35 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-10-30T18:49:09Z",
-      "context": "12.50% on 18 Sep",
+      "retrieved_at": "2026-12-04T03:49:23Z",
+      "context": "12.85% on 7 Oct",
       "inputs": [
         {
           "series": "sbp_pib_10y",
           "code": "TS_GP_BAM_SIRPIBS_AH.PIB0040",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10-07",
+          "period": "2026-11-04",
           "value": 12.85,
-          "retrieved_at": "2026-10-30T18:49:09Z",
-          "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRPIBS_AH.PIB0040.csv",
-          "sha256": "15155f837a5adbb4af8f8a09861faff5fe5dea96c93bec8a1d8ebf29c4bda153"
+          "retrieved_at": "2026-12-04T03:49:23Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRPIBS_AH.PIB0040.csv",
+          "sha256": "1e22cd8811587a75c55226b2a69eb66bcc8c9bb949c984c443216d3f56ca88cf"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 12.5,
-          "display": "12.50%",
-          "period": "2026-09-18",
+          "value": 12.85,
+          "display": "12.85%",
+          "period": "2026-10-07",
           "inputs": [
             {
               "series": "sbp_pib_10y",
               "code": "TS_GP_BAM_SIRPIBS_AH.PIB0040",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09-18",
-              "value": 12.5,
+              "period": "2026-10-07",
+              "value": 12.85,
               "retrieved_at": "2026-10-30T18:49:09Z",
               "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRPIBS_AH.PIB0040.csv",
               "sha256": "15155f837a5adbb4af8f8a09861faff5fe5dea96c93bec8a1d8ebf29c4bda153"
@@ -888,10 +941,10 @@
       "key": "usdpkr",
       "label": "Rupees per US dollar (SBP reference rate)",
       "unit": "rupees",
-      "value": 276.5514,
-      "display": "276.55",
-      "period": "2026-11-18",
-      "period_label": "18 Nov 2026",
+      "value": 276.3637,
+      "display": "276.36",
+      "period": "2026-12-03",
+      "period_label": "3 Dec 2026",
       "status": "official",
       "frequency": "daily",
       "publisher": "State Bank of Pakistan",
@@ -900,38 +953,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-18T15:49:22Z",
-      "context": "276.56 on 17 Nov",
+      "retrieved_at": "2026-12-04T03:49:24Z",
+      "context": "276.37 on 2 Dec",
       "inputs": [
         {
           "series": "sbp_usdpkr",
           "code": "TS_GP_ES_M2M_D.M2MUSD00DY",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-11-18",
-          "value": 276.5514,
-          "retrieved_at": "2026-11-18T15:49:22Z",
-          "file": "raw/sbp_easydata/2026-11-18/TS_GP_ES_M2M_D.M2MUSD00DY.csv",
-          "sha256": "f2bacd2c0b7f614ecc95c0b1ad0ada10ecc6893f616f0a7c799fcd63ace79e50"
+          "period": "2026-12-03",
+          "value": 276.3637,
+          "retrieved_at": "2026-12-04T03:49:24Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_ES_M2M_D.M2MUSD00DY.csv",
+          "sha256": "e168fa70d4a49e4252769d75a14d48260a5eaef3d32f1d795a9a2aee7744bacf"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 276.5632,
-          "display": "276.56",
-          "period": "2026-11-17",
+          "value": 276.3708,
+          "display": "276.37",
+          "period": "2026-12-02",
           "inputs": [
             {
               "series": "sbp_usdpkr",
               "code": "TS_GP_ES_M2M_D.M2MUSD00DY",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-11-17",
-              "value": 276.5632,
-              "retrieved_at": "2026-11-18T15:49:22Z",
-              "file": "raw/sbp_easydata/2026-11-18/TS_GP_ES_M2M_D.M2MUSD00DY.csv",
-              "sha256": "f2bacd2c0b7f614ecc95c0b1ad0ada10ecc6893f616f0a7c799fcd63ace79e50"
+              "period": "2026-12-02",
+              "value": 276.3708,
+              "retrieved_at": "2026-12-04T03:49:24Z",
+              "file": "raw/sbp_easydata/2026-12-04/TS_GP_ES_M2M_D.M2MUSD00DY.csv",
+              "sha256": "e168fa70d4a49e4252769d75a14d48260a5eaef3d32f1d795a9a2aee7744bacf"
             }
           ]
         }
@@ -1113,10 +1166,10 @@
       "key": "pvt_credit",
       "label": "Private-sector credit (y/y)",
       "unit": "percent",
-      "value": 17.390529,
-      "display": "+17.4%",
-      "period": "2026-11-06",
-      "period_label": "6 Nov 2026",
+      "value": 15.586047,
+      "display": "+15.6%",
+      "period": "2026-11-20",
+      "period_label": "20 Nov 2026",
       "status": "official",
       "frequency": "weekly",
       "publisher": "State Bank of Pakistan",
@@ -1125,38 +1178,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-18T15:49:26Z",
-      "context": "+16.8% on 30 Oct",
+      "retrieved_at": "2026-12-04T03:49:27Z",
+      "context": "+16.5% on 13 Nov",
       "inputs": [
         {
           "series": "sbp_pvt_credit_yoy",
           "code": "TS_GP_BAM_M2_W.M000480",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-11-06",
-          "value": 17.39052936,
-          "retrieved_at": "2026-11-18T15:49:26Z",
-          "file": "raw/sbp_easydata/2026-11-18/TS_GP_BAM_M2_W.M000480.csv",
-          "sha256": "70c069f534f56c2a9b66115d276fa7913a22ded22f61605b65d7782df2371438"
+          "period": "2026-11-20",
+          "value": 15.58604742,
+          "retrieved_at": "2026-12-04T03:49:27Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_M2_W.M000480.csv",
+          "sha256": "d2454624812046fec83934afb6424b7ffe1d1b80ba21e28d00d04308add2bdc8"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 16.785952,
-          "display": "+16.8%",
-          "period": "2026-10-30",
+          "value": 16.499873,
+          "display": "+16.5%",
+          "period": "2026-11-13",
           "inputs": [
             {
               "series": "sbp_pvt_credit_yoy",
               "code": "TS_GP_BAM_M2_W.M000480",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-10-30",
-              "value": 16.78595205,
-              "retrieved_at": "2026-11-18T15:49:26Z",
-              "file": "raw/sbp_easydata/2026-11-18/TS_GP_BAM_M2_W.M000480.csv",
-              "sha256": "70c069f534f56c2a9b66115d276fa7913a22ded22f61605b65d7782df2371438"
+              "period": "2026-11-13",
+              "value": 16.49987257,
+              "retrieved_at": "2026-11-27T03:52:23Z",
+              "file": "raw/sbp_easydata/2026-11-27/TS_GP_BAM_M2_W.M000480.csv",
+              "sha256": "bcce0f58b7a7edb14e44699911749a9f7a8ed505c7700eeed7650a19d8c6edb8"
             }
           ]
         }
@@ -1166,10 +1219,10 @@
       "key": "m2",
       "label": "Broad money, M2 (y/y)",
       "unit": "percent",
-      "value": 11.382896,
-      "display": "11.4%",
-      "period": "2026-11-06",
-      "period_label": "6 Nov 2026",
+      "value": 8.993511,
+      "display": "9.0%",
+      "period": "2026-11-20",
+      "period_label": "20 Nov 2026",
       "status": "official",
       "frequency": "weekly",
       "publisher": "State Bank of Pakistan",
@@ -1178,38 +1231,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-18T15:49:28Z",
-      "context": "12.4% on 30 Oct",
+      "retrieved_at": "2026-12-04T03:49:28Z",
+      "context": "13.7% on 13 Nov",
       "inputs": [
         {
           "series": "sbp_m2_yoy",
           "code": "TS_GP_BAM_M2_W.M000500",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-11-06",
-          "value": 11.38289587,
-          "retrieved_at": "2026-11-18T15:49:28Z",
-          "file": "raw/sbp_easydata/2026-11-18/TS_GP_BAM_M2_W.M000500.csv",
-          "sha256": "afb044dba1ba11d679547562c8e51104f2b272e859711467873b79ffdc5afd81"
+          "period": "2026-11-20",
+          "value": 8.993510886,
+          "retrieved_at": "2026-12-04T03:49:28Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_M2_W.M000500.csv",
+          "sha256": "65868d164aa01aee9afc41644586f47501cd87cc0aeb35efc928964429faa7e4"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 12.387483,
-          "display": "12.4%",
-          "period": "2026-10-30",
+          "value": 13.705034,
+          "display": "13.7%",
+          "period": "2026-11-13",
           "inputs": [
             {
               "series": "sbp_m2_yoy",
               "code": "TS_GP_BAM_M2_W.M000500",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-10-30",
-              "value": 12.38748293,
-              "retrieved_at": "2026-11-18T15:49:28Z",
-              "file": "raw/sbp_easydata/2026-11-18/TS_GP_BAM_M2_W.M000500.csv",
-              "sha256": "afb044dba1ba11d679547562c8e51104f2b272e859711467873b79ffdc5afd81"
+              "period": "2026-11-13",
+              "value": 13.705034,
+              "retrieved_at": "2026-11-27T03:52:25Z",
+              "file": "raw/sbp_easydata/2026-11-27/TS_GP_BAM_M2_W.M000500.csv",
+              "sha256": "8f06e00a7954c9ae082de157e58de614f82b95aa61d443bf15fc8e66a435641d"
             }
           ]
         }
@@ -1272,10 +1325,10 @@
       "key": "pib_3y",
       "label": "3-year PIB, auction cut-off",
       "unit": "percent",
-      "value": 12.75,
-      "display": "12.75%",
-      "period": "2026-10-07",
-      "period_label": "7 Oct 2026",
+      "value": 12.64,
+      "display": "12.64%",
+      "period": "2026-11-04",
+      "period_label": "4 Nov 2026",
       "status": "official",
       "frequency": "as-needed",
       "publisher": "State Bank of Pakistan",
@@ -1284,35 +1337,35 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-10-30T18:52:26Z",
-      "context": "12.49% on 18 Sep",
+      "retrieved_at": "2026-12-04T03:49:31Z",
+      "context": "12.75% on 7 Oct",
       "inputs": [
         {
           "series": "sbp_pib_3y",
           "code": "TS_GP_BAM_SIRPIBS_AH.PIB0010",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10-07",
-          "value": 12.75,
-          "retrieved_at": "2026-10-30T18:52:26Z",
-          "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRPIBS_AH.PIB0010.csv",
-          "sha256": "162bf4e0a5c67d09d5c03d2e37692d64a1c7e3bf31284ad6efb58b1d26362a1c"
+          "period": "2026-11-04",
+          "value": 12.64,
+          "retrieved_at": "2026-12-04T03:49:31Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRPIBS_AH.PIB0010.csv",
+          "sha256": "148527315caedd2aa48efadbac61abd9c35c64a62cccb26577e7bec8dd61929b"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 12.49,
-          "display": "12.49%",
-          "period": "2026-09-18",
+          "value": 12.75,
+          "display": "12.75%",
+          "period": "2026-10-07",
           "inputs": [
             {
               "series": "sbp_pib_3y",
               "code": "TS_GP_BAM_SIRPIBS_AH.PIB0010",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09-18",
-              "value": 12.49,
+              "period": "2026-10-07",
+              "value": 12.75,
               "retrieved_at": "2026-10-30T18:52:26Z",
               "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRPIBS_AH.PIB0010.csv",
               "sha256": "162bf4e0a5c67d09d5c03d2e37692d64a1c7e3bf31284ad6efb58b1d26362a1c"
@@ -1325,10 +1378,10 @@
       "key": "pib_5y",
       "label": "5-year PIB, auction cut-off",
       "unit": "percent",
-      "value": 12.9,
-      "display": "12.90%",
-      "period": "2026-10-07",
-      "period_label": "7 Oct 2026",
+      "value": 12.8,
+      "display": "12.80%",
+      "period": "2026-11-04",
+      "period_label": "4 Nov 2026",
       "status": "official",
       "frequency": "as-needed",
       "publisher": "State Bank of Pakistan",
@@ -1337,35 +1390,35 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-10-30T18:52:28Z",
-      "context": "12.49% on 18 Sep",
+      "retrieved_at": "2026-12-04T03:49:32Z",
+      "context": "12.90% on 7 Oct",
       "inputs": [
         {
           "series": "sbp_pib_5y",
           "code": "TS_GP_BAM_SIRPIBS_AH.PIB0020",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10-07",
-          "value": 12.9,
-          "retrieved_at": "2026-10-30T18:52:28Z",
-          "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRPIBS_AH.PIB0020.csv",
-          "sha256": "149de5dd3d3d496e9ed8411da5951d89526fea5de171202300f140e149ec1fea"
+          "period": "2026-11-04",
+          "value": 12.8,
+          "retrieved_at": "2026-12-04T03:49:32Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRPIBS_AH.PIB0020.csv",
+          "sha256": "7c87e02b981e92dc52dd3d5d4a7fa30e1600e5fa228e9bdec5a421a3094da407"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 12.49,
-          "display": "12.49%",
-          "period": "2026-09-18",
+          "value": 12.9,
+          "display": "12.90%",
+          "period": "2026-10-07",
           "inputs": [
             {
               "series": "sbp_pib_5y",
               "code": "TS_GP_BAM_SIRPIBS_AH.PIB0020",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09-18",
-              "value": 12.49,
+              "period": "2026-10-07",
+              "value": 12.9,
               "retrieved_at": "2026-10-30T18:52:28Z",
               "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRPIBS_AH.PIB0020.csv",
               "sha256": "149de5dd3d3d496e9ed8411da5951d89526fea5de171202300f140e149ec1fea"
@@ -1378,10 +1431,10 @@
       "key": "tbill_3m",
       "label": "3-month T-bill, auction cut-off",
       "unit": "percent",
-      "value": 12.0,
-      "display": "12.00%",
-      "period": "2026-10-14",
-      "period_label": "14 Oct 2026",
+      "value": 12.12,
+      "display": "12.12%",
+      "period": "2026-11-25",
+      "period_label": "25 Nov 2026",
       "status": "official",
       "frequency": "as-needed",
       "publisher": "State Bank of Pakistan",
@@ -1390,38 +1443,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-10-30T18:56:45Z",
-      "context": "11.99% on 30 Sep",
+      "retrieved_at": "2026-12-04T03:49:33Z",
+      "context": "12.12% on 11 Nov",
       "inputs": [
         {
           "series": "sbp_tbill_3m",
           "code": "TS_GP_BAM_SIRTBIL_AH.TB0010",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10-14",
-          "value": 12.0,
-          "retrieved_at": "2026-10-30T18:56:45Z",
-          "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRTBIL_AH.TB0010.0bd6f18ef539.csv",
-          "sha256": "0bd6f18ef5399968d4b3f1567f91b2db9ba5d1b0001c0afd38c942a94924e652"
+          "period": "2026-11-25",
+          "value": 12.12,
+          "retrieved_at": "2026-12-04T03:49:33Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRTBIL_AH.TB0010.csv",
+          "sha256": "f16cd2d4a547b34517b571c01ff74562fb7b9506434160e4e634136dd93ea2a1"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 11.99,
-          "display": "11.99%",
-          "period": "2026-09-30",
+          "value": 12.12,
+          "display": "12.12%",
+          "period": "2026-11-11",
           "inputs": [
             {
               "series": "sbp_tbill_3m",
               "code": "TS_GP_BAM_SIRTBIL_AH.TB0010",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09-30",
-              "value": 11.99,
-              "retrieved_at": "2026-10-30T18:56:45Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRTBIL_AH.TB0010.0bd6f18ef539.csv",
-              "sha256": "0bd6f18ef5399968d4b3f1567f91b2db9ba5d1b0001c0afd38c942a94924e652"
+              "period": "2026-11-11",
+              "value": 12.12,
+              "retrieved_at": "2026-12-04T03:49:33Z",
+              "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRTBIL_AH.TB0010.csv",
+              "sha256": "f16cd2d4a547b34517b571c01ff74562fb7b9506434160e4e634136dd93ea2a1"
             }
           ]
         }
@@ -1431,10 +1484,10 @@
       "key": "tbill_6m",
       "label": "6-month T-bill, auction cut-off",
       "unit": "percent",
-      "value": 12.4,
-      "display": "12.40%",
-      "period": "2026-10-14",
-      "period_label": "14 Oct 2026",
+      "value": 12.3,
+      "display": "12.30%",
+      "period": "2026-11-25",
+      "period_label": "25 Nov 2026",
       "status": "official",
       "frequency": "as-needed",
       "publisher": "State Bank of Pakistan",
@@ -1443,38 +1496,38 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "as_published@1",
       "calc_note": "",
-      "retrieved_at": "2026-10-30T18:56:46Z",
-      "context": "12.45% on 30 Sep",
+      "retrieved_at": "2026-12-04T03:49:35Z",
+      "context": "12.19% on 11 Nov",
       "inputs": [
         {
           "series": "sbp_tbill_6m",
           "code": "TS_GP_BAM_SIRTBIL_AH.TB0020",
           "publisher": "State Bank of Pakistan",
           "dataset": "EasyData",
-          "period": "2026-10-14",
-          "value": 12.4,
-          "retrieved_at": "2026-10-30T18:56:46Z",
-          "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRTBIL_AH.TB0020.e63badd66ac3.csv",
-          "sha256": "e63badd66ac3ec6aefbac03d441c849925ab664a5d80600721f5fe193a7fe4f8"
+          "period": "2026-11-25",
+          "value": 12.3,
+          "retrieved_at": "2026-12-04T03:49:35Z",
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRTBIL_AH.TB0020.csv",
+          "sha256": "c0adb92147fe10e0effed72dd05613a5ca551acd59c46ebef1d2bd3cdfd5b62d"
         }
       ],
       "context_items": [
         {
           "kind": "previous",
-          "value": 12.45,
-          "display": "12.45%",
-          "period": "2026-09-30",
+          "value": 12.19,
+          "display": "12.19%",
+          "period": "2026-11-11",
           "inputs": [
             {
               "series": "sbp_tbill_6m",
               "code": "TS_GP_BAM_SIRTBIL_AH.TB0020",
               "publisher": "State Bank of Pakistan",
               "dataset": "EasyData",
-              "period": "2026-09-30",
-              "value": 12.45,
-              "retrieved_at": "2026-10-30T18:56:46Z",
-              "file": "raw/sbp_easydata/2026-10-30/TS_GP_BAM_SIRTBIL_AH.TB0020.e63badd66ac3.csv",
-              "sha256": "e63badd66ac3ec6aefbac03d441c849925ab664a5d80600721f5fe193a7fe4f8"
+              "period": "2026-11-11",
+              "value": 12.19,
+              "retrieved_at": "2026-12-04T03:49:35Z",
+              "file": "raw/sbp_easydata/2026-12-04/TS_GP_BAM_SIRTBIL_AH.TB0020.csv",
+              "sha256": "c0adb92147fe10e0effed72dd05613a5ca551acd59c46ebef1d2bd3cdfd5b62d"
             }
           ]
         }
@@ -1493,8 +1546,8 @@
       "unit": "Index",
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "fy_months@1",
-      "calc_note": "FY26 and FY27 to 2026-08",
-      "retrieved_at": "2026-10-30T14:44:07Z",
+      "calc_note": "FY26 and FY27 to 2026-09",
+      "retrieved_at": "2026-11-27T03:35:54Z",
       "points": [
         {
           "fy": "FY26",
@@ -1585,14 +1638,21 @@
           "month": "Jul",
           "index": 0,
           "period": "2026-07",
-          "value": 119.1
+          "value": 119.1492389
         },
         {
           "fy": "FY27",
           "month": "Aug",
           "index": 1,
           "period": "2026-08",
-          "value": 113.19
+          "value": 113.1885307
+        },
+        {
+          "fy": "FY27",
+          "month": "Sep",
+          "index": 2,
+          "period": "2026-09",
+          "value": 116.7881335
         }
       ],
       "files": [
@@ -1600,6 +1660,11 @@
           "file": "raw/sbp_easydata/2026-10-30/TS_GP_RL_LSM1516_M.LSM000160000.csv",
           "sha256": "5100807fe7438fc30d92b22a2fa7347ecb2a3ad4ed6f769d9be6a5e376382522",
           "retrieved_at": "2026-10-30T14:44:07Z"
+        },
+        {
+          "file": "raw/sbp_easydata/2026-11-27/TS_GP_RL_LSM1516_M.LSM000160000.csv",
+          "sha256": "6c35717b8f291c8339d3d6be446a7ed22fdfefc35d3c75de8f3ee43f44010e49",
+          "retrieved_at": "2026-11-27T03:35:54Z"
         }
       ]
     },
@@ -1698,12 +1763,8 @@
       "source_url": "https://easydata.sbp.org.pk/",
       "calc": "recent@1",
       "calc_note": "",
-      "retrieved_at": "2026-11-06T02:30:06Z",
+      "retrieved_at": "2026-12-04T03:37:35Z",
       "points": [
-        {
-          "period": "2024-11",
-          "value": 4.9
-        },
         {
           "period": "2024-12",
           "value": 4.1
@@ -1795,6 +1856,10 @@
         {
           "period": "2026-10",
           "value": 9.6
+        },
+        {
+          "period": "2026-11",
+          "value": 9.7
         }
       ],
       "files": [
@@ -1807,6 +1872,11 @@
           "file": "raw/sbp_easydata/2026-11-06/TS_GP_PT_CPI_M.P00011516.csv",
           "sha256": "d594f0a015c9c41c7c6a3d82860fa32a95860b1f6d33546ad9a2fc13a89c32aa",
           "retrieved_at": "2026-11-06T02:30:06Z"
+        },
+        {
+          "file": "raw/sbp_easydata/2026-12-04/TS_GP_PT_CPI_M.P00011516.csv",
+          "sha256": "2324f3ea472cb3adbbe120a9035da2cc05e0315e74dd25bd7fb537891ac1a9a8",
+          "retrieved_at": "2026-12-04T03:37:35Z"
         }
       ]
     }

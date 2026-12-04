@@ -59,9 +59,25 @@
     "label": "6 Nov 2026",
     "sbp_bn": 21.57,
     "kind": "Actual",
-    "note": "Latest week",
+    "note": "Weekly reading",
     "source": "Business Recorder: SBP reserves, 6 Nov",
     "url": "https://www.brecorder.com/news/40448606/sbp-held-foreign-exchange-reserves-rise-11-million-to-2157-billion"
+  },
+  {
+    "label": "20 Nov 2026",
+    "sbp_bn": 21.6,
+    "kind": "Actual",
+    "note": "Weekly reading",
+    "source": "Express Tribune: SBP reserves, 20 Nov",
+    "url": "https://tribune.com.pk/story/2642547/sbps-foreign-reserves-rise-8m"
+  },
+  {
+    "label": "27 Nov 2026",
+    "sbp_bn": 21.61,
+    "kind": "Actual",
+    "note": "Latest week",
+    "source": "Business Recorder: SBP reserves, 27 Nov",
+    "url": "https://www.brecorder.com/news/40451938/sbp-held-foreign-exchange-reserves-rise-11mn-to-2161bn"
   },
   {
     "label": "Dec 2026",

@@ -738,6 +738,8 @@ range = [0.0, 40.0]
 jump_abs = 3.0
 max_age_days = 35
 confirm = "Must match the 12-month cut-off in SBP's T-bill auction results."
+status = "confirmed"
+confirmed = "4 Dec 2026: 25 Nov 2026 = 12.52%, as in SBP's T-bill auction result (12-month cut-off 12.5240%)"
 
 [[indicators]]
 key = "pib_10y"

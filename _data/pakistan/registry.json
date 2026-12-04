@@ -411,7 +411,7 @@
       "key": "tbill_12m",
       "label": "12-month T-bill, auction cut-off",
       "unit": "percent",
-      "status": "needs-confirmation",
+      "status": "confirmed",
       "section": "markets",
       "calc": "as_published@1",
       "series": [

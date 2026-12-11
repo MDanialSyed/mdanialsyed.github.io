@@ -1,24 +1,24 @@
 [
   {
-    "when": "Early Dec",
-    "event": "November CPI (PBS)",
-    "note": "October's figure came out on 2 Nov",
-    "source": "PBS: price statistics",
-    "url": "https://www.pbs.gov.pk/price-statistics/"
-  },
-  {
-    "when": "Dec (date TBC)",
+    "when": "11 Dec",
     "event": "IMF Executive Board: fourth EFF review",
-    "note": "Expected in the second week; releases about $1.2bn if approved",
-    "source": "The Nation: IMF Board in December",
-    "url": "https://www.nation.com.pk/08-Nov-2026/imf-consider-approving-dollar-1-2b-disbursement-pakistan-next-month"
+    "note": "Also covers the third RSF review and the Article IV consultation; releases about $1.21bn if approved",
+    "source": "Business Recorder: IMF Board on 11 Dec",
+    "url": "https://www.brecorder.com/news/40451678/imf-board-to-discuss-pakistan-on-11th"
   },
   {
     "when": "14 Dec",
     "event": "Next SBP Monetary Policy Committee",
-    "note": "Rate decision",
-    "source": "Mettis Global: SBP FY27 MPC calendar",
-    "url": "https://mettisglobal.news/SBP-releases-FY27-MPC-meeting-calendar-expands-monetary-policy-communication-61352"
+    "note": "Rate decision; 92% of those in a Topline Securities survey expect a hold at 12.00%",
+    "source": "ProPakistani: Topline survey, 7 Dec",
+    "url": "https://propakistani.pk/2026/12/07/sbp-likely-to-keep-interest-rate-unchanged-to-end-2026/"
+  },
+  {
+    "when": "16 Dec",
+    "event": "PIB auction (SBP)",
+    "note": "Target Rs450bn, including a new 7-year bond",
+    "source": "SBP: PIB auction calendar, Nov 2026–Jan 2027",
+    "url": "https://www.sbp.org.pk/assets/document/Auction-Bond.pdf"
   },
   {
     "when": "Mid-Dec",
@@ -26,6 +26,13 @@
     "note": "October's figure came out on 17 Nov",
     "source": "Business Recorder: current account, Oct 2026",
     "url": "https://www.brecorder.com/news/40449346/pakistan-posts-39mn-current-account-surplus-in-oct-2026"
+  },
+  {
+    "when": "Early Jan",
+    "event": "December CPI (PBS)",
+    "note": "November's figure came out on 1 Dec",
+    "source": "PBS: price statistics",
+    "url": "https://www.pbs.gov.pk/price-statistics/"
   },
   {
     "when": "Thursdays",

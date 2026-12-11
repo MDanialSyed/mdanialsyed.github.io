@@ -1,7 +1,7 @@
 [
   {
     "item": "Headline inflation",
-    "latest": "9.6% (Oct)",
+    "latest": "9.7% (Nov)",
     "target": "5–7% over the medium term",
     "status": "Above target",
     "tone": "bad",
@@ -11,7 +11,7 @@
   },
   {
     "item": "SBP reserves",
-    "latest": "$21.57bn (6 Nov)",
+    "latest": "$21.62bn (4 Dec)",
     "target": "$23bn by end-Dec 2026",
     "status": "Short of goal",
     "tone": "warn",
@@ -31,13 +31,13 @@
   },
   {
     "item": "FBR tax collection",
-    "latest": "Rs4.06tr (Jul–Oct)",
-    "target": "about Rs4.18tr for Jul–Oct",
+    "latest": "Rs5.03tr (Jul–Nov)",
+    "target": "about Rs5.26tr for Jul–Nov",
     "status": "Missed",
     "tone": "bad",
-    "note": "First shortfall of FY27: Rs124bn, with income tax Rs165bn below target",
-    "source": "Profit: FBR collection, Jul–Oct FY27",
-    "url": "https://profit.pakistantoday.com.pk/2026/10/31/fbr-collects-rs974-billion-in-october-rs406-trillion-in-four-months-of-fy27"
+    "note": "About Rs230bn short; November alone missed by Rs137bn",
+    "source": "Geo News: FBR collection, Jul–Nov FY27",
+    "url": "https://www.geo.tv/latest/693316-fbr-misses-five-month-fy27-tax-collection-target-by-rs231bn"
   },
   {
     "item": "Primary balance, FY26",
@@ -65,8 +65,8 @@
     "target": "Board approval of 4th review",
     "status": "Pending",
     "tone": "warn",
-    "note": "About $1.2bn to follow approval; Board expected in December",
-    "source": "The Nation: IMF Board in December",
-    "url": "https://www.nation.com.pk/08-Nov-2026/imf-consider-approving-dollar-1-2b-disbursement-pakistan-next-month"
+    "note": "About $1.21bn to follow approval; Board meeting on 11 Dec",
+    "source": "The Nation: IMF Board, 11 Dec",
+    "url": "https://www.nation.com.pk/11-Dec-2026/imf-board-consider-releasing-dollar-1-2b-pakistan-today"
   }
 ]

@@ -59,24 +59,56 @@
     "label": "6 Nov 2026",
     "sbp_bn": 21.57,
     "kind": "Actual",
-    "note": "Latest week",
+    "note": "Weekly reading",
     "source": "Business Recorder: SBP reserves, 6 Nov",
     "url": "https://www.brecorder.com/news/40448606/sbp-held-foreign-exchange-reserves-rise-11-million-to-2157-billion"
+  },
+  {
+    "label": "20 Nov 2026",
+    "sbp_bn": 21.6,
+    "kind": "Actual",
+    "note": "Weekly reading",
+    "source": "Express Tribune: SBP reserves, 20 Nov",
+    "url": "https://tribune.com.pk/story/2642547/sbps-foreign-reserves-rise-8m"
+  },
+  {
+    "label": "27 Nov 2026",
+    "sbp_bn": 21.61,
+    "kind": "Actual",
+    "note": "Weekly reading",
+    "source": "Business Recorder: SBP reserves, 27 Nov",
+    "url": "https://www.brecorder.com/news/40451938/sbp-held-foreign-exchange-reserves-rise-11mn-to-2161bn"
+  },
+  {
+    "label": "4 Dec 2026",
+    "sbp_bn": 21.62,
+    "kind": "Actual",
+    "note": "Weekly reading",
+    "source": "Business Recorder: SBP reserves, 4 Dec",
+    "url": "https://www.brecorder.com/news/40453012/sbp-held-foreign-exchange-reserves-rise-11mn-to-2162bn"
+  },
+  {
+    "label": "11 Dec 2026",
+    "sbp_bn": 21.85,
+    "kind": "Actual",
+    "note": "Latest week",
+    "source": "SBP: liquid foreign exchange reserves, 11 Dec",
+    "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
   },
   {
     "label": "Dec 2026",
     "sbp_bn": 23.0,
     "kind": "Goal",
-    "note": "SBP Governor's goal",
-    "source": "Mettis Global: SBP Governor's press conference, 26 Oct",
-    "url": "https://mettisglobal.news/SBP-sees-forex-reserves-at-25bn-by-June-2027-64519"
+    "note": "SBP's expectation",
+    "source": "SBP Monetary Policy Statement, 14 Dec 2026",
+    "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf"
   },
   {
     "label": "Jun 2027",
     "sbp_bn": 25.0,
     "kind": "Goal",
-    "note": "SBP Governor's goal",
-    "source": "Mettis Global: SBP Governor's press conference, 26 Oct",
-    "url": "https://mettisglobal.news/SBP-sees-forex-reserves-at-25bn-by-June-2027-64519"
+    "note": "SBP's expectation",
+    "source": "SBP Monetary Policy Statement, 14 Dec 2026",
+    "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf"
   }
 ]

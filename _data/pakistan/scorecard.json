@@ -1,43 +1,43 @@
 [
   {
     "item": "Headline inflation",
-    "latest": "9.6% (Oct)",
+    "latest": "9.7% (Nov)",
     "target": "5–7% over the medium term",
     "status": "Above target",
     "tone": "bad",
-    "note": "SBP no longer gives a date for getting back into range",
-    "source": "SBP Monetary Policy Statement, 26 Oct 2026",
-    "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-26-Oct-2026.pdf"
+    "note": "SBP expects it to move gradually towards the range by end-FY27",
+    "source": "SBP Monetary Policy Statement, 14 Dec 2026",
+    "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf"
   },
   {
     "item": "SBP reserves",
-    "latest": "$21.57bn (6 Nov)",
+    "latest": "$21.85bn (11 Dec)",
     "target": "$23bn by end-Dec 2026",
     "status": "Short of goal",
     "tone": "warn",
-    "note": "Up $11m in the latest week",
-    "source": "Mettis Global: SBP Governor's press conference, 26 Oct",
-    "url": "https://mettisglobal.news/SBP-sees-forex-reserves-at-25bn-by-June-2027-64519"
+    "note": "Up $231m in the latest week; about $1.2bn from the IMF still to show",
+    "source": "SBP Monetary Policy Statement, 14 Dec 2026",
+    "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf"
   },
   {
     "item": "Current account, FY27",
-    "latest": "−$850m (Jul–Oct)",
+    "latest": "−$982m (Jul–Nov)",
     "target": "Deficit of 0–1% of GDP",
     "status": "Inside range",
     "tone": "warn",
-    "note": "October showed a $39m surplus, the first of FY27",
-    "source": "The Nation: SBP raises rate to 12%",
-    "url": "https://www.nation.com.pk/27-Oct-2026/sbp-raises-policy-rate-50-bps-12pc"
+    "note": "November showed a $158m deficit after a $65m surplus in October (first put at $39m)",
+    "source": "SBP Monetary Policy Statement, 14 Dec 2026",
+    "url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf"
   },
   {
     "item": "FBR tax collection",
-    "latest": "Rs4.06tr (Jul–Oct)",
-    "target": "about Rs4.18tr for Jul–Oct",
+    "latest": "Rs5.03tr (Jul–Nov)",
+    "target": "about Rs5.26tr for Jul–Nov",
     "status": "Missed",
     "tone": "bad",
-    "note": "First shortfall of FY27: Rs124bn, with income tax Rs165bn below target",
-    "source": "Profit: FBR collection, Jul–Oct FY27",
-    "url": "https://profit.pakistantoday.com.pk/2026/10/31/fbr-collects-rs974-billion-in-october-rs406-trillion-in-four-months-of-fy27"
+    "note": "About Rs230bn short; November alone missed by Rs137bn",
+    "source": "Geo News: FBR collection, Jul–Nov FY27",
+    "url": "https://www.geo.tv/latest/693316-fbr-misses-five-month-fy27-tax-collection-target-by-rs231bn"
   },
   {
     "item": "Primary balance, FY26",
@@ -61,12 +61,12 @@
   },
   {
     "item": "IMF programme",
-    "latest": "Staff-level agreement (7 Oct)",
+    "latest": "4th review approved (11 Dec)",
     "target": "Board approval of 4th review",
-    "status": "Pending",
-    "tone": "warn",
-    "note": "About $1.2bn to follow approval; Board expected in December",
-    "source": "The Nation: IMF Board in December",
-    "url": "https://www.nation.com.pk/08-Nov-2026/imf-consider-approving-dollar-1-2b-disbursement-pakistan-next-month"
+    "status": "Approved",
+    "tone": "ok",
+    "note": "About $1.2bn received on 15 Dec",
+    "source": "Business Recorder: IMF Board approval, 12 Dec",
+    "url": "https://www.brecorder.com/news/40453283"
   }
 ]

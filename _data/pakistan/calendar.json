@@ -1,37 +1,44 @@
 [
   {
-    "when": "Early Dec",
-    "event": "November CPI (PBS)",
-    "note": "October's figure came out on 2 Nov",
+    "when": "31 Dec",
+    "event": "SBP reserves, week to 24 Dec",
+    "note": "Last weekly reading before the end-December goal of $23bn",
+    "source": "SBP: liquid foreign exchange reserves",
+    "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
+  },
+  {
+    "when": "End-Dec",
+    "event": "FBR half-year collection",
+    "note": "Target Rs7.02tr for July–December; the government has told the IMF it will review tax exemptions if it is missed",
+    "source": "Pakistan Times: FBR December target, 20 Dec",
+    "url": "https://www.pakistantimes.com/pakistan-fbr-december-2026-revenue-target-tax-exemptions-20343/"
+  },
+  {
+    "when": "Early Jan",
+    "event": "December CPI (PBS)",
+    "note": "November's figure came out on 1 Dec",
     "source": "PBS: price statistics",
     "url": "https://www.pbs.gov.pk/price-statistics/"
   },
   {
-    "when": "Dec (date TBC)",
-    "event": "IMF Executive Board: fourth EFF review",
-    "note": "Expected in the second week; releases about $1.2bn if approved",
-    "source": "The Nation: IMF Board in December",
-    "url": "https://www.nation.com.pk/08-Nov-2026/imf-consider-approving-dollar-1-2b-disbursement-pakistan-next-month"
+    "when": "6 Jan",
+    "event": "T-bill auction (SBP)",
+    "note": "12-month cut-off was 12.90% on 23 Dec",
+    "source": "SBP: T-bill auction cut-offs",
+    "url": "https://www.sbp.org.pk/ecodata/auction-treasurybills.pdf"
   },
   {
-    "when": "14 Dec",
+    "when": "15 Jan",
+    "event": "PIB auction (SBP)",
+    "note": "Target Rs450bn",
+    "source": "SBP: upcoming auctions",
+    "url": "https://www.sbp.org.pk/ecodata/Auction-Investment.pdf"
+  },
+  {
+    "when": "25 Jan",
     "event": "Next SBP Monetary Policy Committee",
-    "note": "Rate decision",
-    "source": "Mettis Global: SBP FY27 MPC calendar",
+    "note": "Rate held at 12.00% on 14 Dec",
+    "source": "Mettis Global: SBP's FY27 MPC calendar",
     "url": "https://mettisglobal.news/SBP-releases-FY27-MPC-meeting-calendar-expands-monetary-policy-communication-61352"
-  },
-  {
-    "when": "Mid-Dec",
-    "event": "November current account (SBP)",
-    "note": "October's figure came out on 17 Nov",
-    "source": "Business Recorder: current account, Oct 2026",
-    "url": "https://www.brecorder.com/news/40449346/pakistan-posts-39mn-current-account-surplus-in-oct-2026"
-  },
-  {
-    "when": "Thursdays",
-    "event": "SBP weekly reserves",
-    "note": "Week to the previous Friday",
-    "source": "SBP: liquid foreign exchange reserves",
-    "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
   }
 ]

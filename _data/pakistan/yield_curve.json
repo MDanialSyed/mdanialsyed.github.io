@@ -1,74 +1,83 @@
 [
   {
     "tenor": "1M",
-    "latest": 12.1055,
-    "previous": null,
-    "latest_display": "12.11%",
-    "previous_display": "n/a",
-    "latest_date": "2026-10-28",
-    "previous_date": null
+    "latest": 12.2463,
+    "previous": 11.8878,
+    "latest_display": "12.25%",
+    "previous_display": "11.89%",
+    "latest_date": "2026-12-23",
+    "previous_date": "2026-12-09"
   },
   {
     "tenor": "3M",
-    "latest": 12.4261,
-    "previous": 12.0,
-    "latest_display": "12.43%",
-    "previous_display": "12.00%",
-    "latest_date": "2026-10-28",
-    "previous_date": "2026-10-14"
+    "latest": 12.4707,
+    "previous": 12.3498,
+    "latest_display": "12.47%",
+    "previous_display": "12.35%",
+    "latest_date": "2026-12-23",
+    "previous_date": "2026-12-09"
   },
   {
     "tenor": "6M",
-    "latest": 12.65,
-    "previous": 12.4,
-    "latest_display": "12.65%",
-    "previous_display": "12.40%",
-    "latest_date": "2026-10-28",
-    "previous_date": "2026-10-14"
+    "latest": 12.6901,
+    "previous": 12.52,
+    "latest_display": "12.69%",
+    "previous_display": "12.52%",
+    "latest_date": "2026-12-23",
+    "previous_date": "2026-12-09"
   },
   {
     "tenor": "12M",
-    "latest": 12.89,
-    "previous": 12.5,
-    "latest_display": "12.89%",
-    "previous_display": "12.50%",
-    "latest_date": "2026-10-28",
-    "previous_date": "2026-10-14"
+    "latest": 12.8999,
+    "previous": 12.64,
+    "latest_display": "12.90%",
+    "previous_display": "12.64%",
+    "latest_date": "2026-12-23",
+    "previous_date": "2026-12-09"
   },
   {
     "tenor": "2Y",
-    "latest": null,
+    "latest": 12.79,
     "previous": 12.399,
-    "latest_display": "n/a",
+    "latest_display": "12.79%",
     "previous_display": "12.40%",
-    "latest_date": null,
+    "latest_date": "2026-11-04",
     "previous_date": "2026-09-18"
   },
   {
     "tenor": "3Y",
-    "latest": 12.75,
-    "previous": 12.49,
-    "latest_display": "12.75%",
-    "previous_display": "12.49%",
-    "latest_date": "2026-10-07",
-    "previous_date": "2026-09-18"
+    "latest": 12.6102,
+    "previous": 12.638,
+    "latest_display": "12.61%",
+    "previous_display": "12.64%",
+    "latest_date": "2026-12-16",
+    "previous_date": "2026-11-04"
   },
   {
     "tenor": "5Y",
-    "latest": 12.9,
-    "previous": 12.49,
-    "latest_display": "12.90%",
-    "previous_display": "12.49%",
-    "latest_date": "2026-10-07",
-    "previous_date": "2026-09-18"
+    "latest": 12.778,
+    "previous": 12.8,
+    "latest_display": "12.78%",
+    "previous_display": "12.80%",
+    "latest_date": "2026-12-16",
+    "previous_date": "2026-11-04"
+  },
+  {
+    "tenor": "7Y",
+    "latest": 12.799,
+    "previous": null,
+    "latest_display": "12.80%",
+    "previous_display": "n/a",
+    "latest_date": "2026-12-16",
+    "previous_date": null
   },
   {
     "tenor": "10Y",
     "latest": 12.85,
-    "previous": 12.5,
+    "previous": 12.85,
     "latest_display": "12.85%",
-    "previous_display": "12.50%",
-    "latest_date": "2026-10-07",
-    "previous_date": "2026-09-18"
+    "previous_display": "12.85%",
+    "latest_date": "2026-12-16",
+    "previous_date": "2026-11-04"
   }
 ]

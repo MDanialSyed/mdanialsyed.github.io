@@ -1,38 +1,38 @@
 [
   {
     "item": "Current account balance",
-    "total": "−$850m",
-    "m1": "$39m",
-    "m2": "−$371m",
-    "change": "−$1,062m a year earlier",
-    "source": "Business Recorder: current account, Oct 2026",
-    "url": "https://www.brecorder.com/news/40449346/pakistan-posts-39mn-current-account-surplus-in-oct-2026"
+    "total": "−$982m",
+    "m1": "−$158m",
+    "m2": "$65m",
+    "change": "−$1,046m a year earlier",
+    "source": "SBP: balance of payments summary, Nov 2026",
+    "url": "https://www.sbp.org.pk/ecodata/Balancepayment_BPM6.pdf"
   },
   {
     "item": "Workers' remittances",
-    "total": "$14.77bn",
-    "m1": "$3.89bn",
-    "m2": "$3.59bn",
-    "change": "+14%",
-    "source": "APP: SBP balance of payments, Oct 2026",
-    "url": "https://www.app.com.pk/business/current-account-balance-records-39-million-surplus-in-october-fy27-sbp/"
+    "total": "$18.45bn",
+    "m1": "$3.69bn",
+    "m2": "$3.89bn",
+    "change": "+14.3%",
+    "source": "SBP EasyData: workers' remittances",
+    "url": "https://easydata.sbp.org.pk/"
   },
   {
     "item": "Goods exports",
-    "total": "$11.34bn",
-    "m1": "$2.93bn",
-    "m2": "$2.96bn",
-    "change": "+8.5%",
-    "source": "PkRevenue: PBS trade data, Oct 2026",
-    "url": "https://pkrevenue.com/pakistan-trade-deficit-rises-16-percent-14-63-billion/"
+    "total": "$14.30bn",
+    "m1": "$2.83bn",
+    "m2": "$2.97bn",
+    "change": "+11.2%",
+    "source": "The Economy: PBS trade data, Nov 2026",
+    "url": "https://economy.com.pk/pakistan-goods-trade-deficit-july-november-2026-imports-exports-pbs/"
   },
   {
     "item": "Goods imports",
-    "total": "$25.96bn",
-    "m1": "$6.81bn",
-    "m2": "$6.49bn",
-    "change": "+12.6%",
-    "source": "PkRevenue: PBS trade data, Oct 2026",
-    "url": "https://pkrevenue.com/pakistan-trade-deficit-rises-16-percent-14-63-billion/"
+    "total": "$33.23bn",
+    "m1": "$7.00bn",
+    "m2": "$7.07bn",
+    "change": "+17.1%",
+    "source": "The Economy: PBS trade data, Nov 2026",
+    "url": "https://economy.com.pk/pakistan-goods-trade-deficit-july-november-2026-imports-exports-pbs/"
   }
 ]

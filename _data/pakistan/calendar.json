@@ -1,24 +1,10 @@
 [
   {
-    "when": "31 Dec",
-    "event": "SBP reserves, week to 24 Dec",
-    "note": "Last weekly reading before the end-December goal of $23bn",
-    "source": "SBP: liquid foreign exchange reserves",
-    "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
-  },
-  {
-    "when": "End-Dec",
-    "event": "FBR half-year collection",
-    "note": "Target Rs7.02tr for July–December; the government has told the IMF it will review tax exemptions if it is missed",
-    "source": "Pakistan Times: FBR December target, 20 Dec",
-    "url": "https://www.pakistantimes.com/pakistan-fbr-december-2026-revenue-target-tax-exemptions-20343/"
-  },
-  {
     "when": "Early Jan",
     "event": "December CPI (PBS)",
-    "note": "November's figure came out on 1 Dec",
-    "source": "PBS: price statistics",
-    "url": "https://www.pbs.gov.pk/price-statistics/"
+    "note": "The Finance Division expects 9.5–10.5%, likely near the lower end; November was 9.7%",
+    "source": "Finance Division: Monthly Economic Update, Dec 2026",
+    "url": "https://www.finance.gov.pk/economic/Monthly_Economic_Update_and_Outlook_December_2026.pdf"
   },
   {
     "when": "6 Jan",
@@ -26,6 +12,13 @@
     "note": "12-month cut-off was 12.90% on 23 Dec",
     "source": "SBP: T-bill auction cut-offs",
     "url": "https://www.sbp.org.pk/ecodata/auction-treasurybills.pdf"
+  },
+  {
+    "when": "7 Jan",
+    "event": "SBP reserves, week to 31 Dec",
+    "note": "Shows whether the end-December goal of $23bn was met; $22.69bn on 24 Dec",
+    "source": "SBP: liquid foreign exchange reserves",
+    "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
   },
   {
     "when": "15 Jan",

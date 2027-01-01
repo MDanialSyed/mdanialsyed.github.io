@@ -2,7 +2,7 @@
   {
     "quarter": "Q1 FY26",
     "months": "Jul–Sep 2025",
-    "growth": 3.89
+    "growth": 3.86
   },
   {
     "quarter": "Q2 FY26",
@@ -18,5 +18,10 @@
     "quarter": "Q4 FY26",
     "months": "Apr–Jun 2026",
     "growth": 2.0
+  },
+  {
+    "quarter": "Q1 FY27",
+    "months": "Jul–Sep 2026",
+    "growth": 3.84
   }
 ]

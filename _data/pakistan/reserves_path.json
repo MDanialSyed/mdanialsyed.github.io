@@ -99,9 +99,17 @@
     "label": "18 Dec 2026",
     "sbp_bn": 22.55,
     "kind": "Actual",
-    "note": "Latest week; includes the IMF's $1.2bn",
+    "note": "Includes the IMF's $1.2bn",
     "source": "SBP: liquid foreign exchange reserves, 18 Dec",
     "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
+  },
+  {
+    "label": "24 Dec 2026",
+    "sbp_bn": 22.69,
+    "kind": "Actual",
+    "note": "Latest week",
+    "source": "Business Recorder: SBP reserves, week to 24 Dec",
+    "url": "https://www.brecorder.com/news/40456200/sbp-held-forex-reserves-rise-144mn-to-2269bn"
   },
   {
     "label": "Dec 2026",

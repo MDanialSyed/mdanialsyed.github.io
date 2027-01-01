@@ -11,13 +11,13 @@
   },
   {
     "item": "SBP reserves",
-    "latest": "$22.55bn (18 Dec)",
+    "latest": "$22.69bn (24 Dec)",
     "target": "$23bn by end-Dec 2026",
     "status": "Short of goal",
     "tone": "warn",
-    "note": "Up $703m in the week to 18 Dec as the IMF's $1.2bn arrived; $0.45bn short of the goal",
-    "source": "SBP: liquid foreign exchange reserves, 18 Dec",
-    "url": "https://www.sbp.org.pk/assets/document/forex.pdf"
+    "note": "Up $144m in the week to 24 Dec on government inflows; $0.31bn short, with the 31 Dec reading still to come",
+    "source": "Business Recorder: SBP reserves, week to 24 Dec",
+    "url": "https://www.brecorder.com/news/40456200/sbp-held-forex-reserves-rise-144mn-to-2269bn"
   },
   {
     "item": "Current account, FY27",
@@ -31,13 +31,13 @@
   },
   {
     "item": "FBR tax collection",
-    "latest": "Rs5.03tr (Jul–Nov)",
-    "target": "about Rs5.26tr for Jul–Nov",
+    "latest": "Rs6.54tr (Jul–Dec)",
+    "target": "Rs7.02tr for Jul–Dec",
     "status": "Missed",
     "tone": "bad",
-    "note": "About Rs230bn short; November alone missed by Rs137bn",
-    "source": "Geo News: FBR collection, Jul–Nov FY27",
-    "url": "https://www.geo.tv/latest/693316-fbr-misses-five-month-fy27-tax-collection-target-by-rs231bn"
+    "note": "Rs486bn short (provisional); December alone missed by Rs258bn",
+    "source": "Dawn: FBR collection, Jul–Dec FY27",
+    "url": "https://www.dawn.com/news/2055086/6mfy27-revenue-target-missed-by-rs486bn"
   },
   {
     "item": "Primary balance, FY26",
@@ -51,13 +51,13 @@
   },
   {
     "item": "Real GDP growth",
-    "latest": "2.0% (Q4 FY26)",
+    "latest": "3.84% (Q1 FY27)",
     "target": "3.5–4.5% in FY27 (SBP)",
-    "status": "Below range",
-    "tone": "warn",
-    "note": "Full FY26 grew 3.65%",
-    "source": "PBS National Accounts Committee, 19 Oct",
-    "url": "https://www.pbs.gov.pk/national-accounts-committee-nac-meeting/"
+    "status": "Inside range",
+    "tone": "ok",
+    "note": "FY26 growth revised to 3.73%",
+    "source": "The Nation: National Accounts Committee, 30 Dec",
+    "url": "https://www.nation.com.pk/31-Dec-2026/economy-posted-3-84pc-growth-first-quarter-nac"
   },
   {
     "item": "IMF programme",

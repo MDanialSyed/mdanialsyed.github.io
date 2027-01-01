@@ -3,15 +3,15 @@
     {
       "key": "kse_ytd",
       "label": "KSE-100, change since the end of last year",
-      "value": -0.039227,
-      "display": "−3.9% YTD",
+      "value": -0.033321,
+      "display": "−3.3% YTD",
       "tone": "bad"
     },
     {
       "key": "pkr_ytd",
       "label": "Rupee against the dollar since the end of last year",
-      "value": 0.014185,
-      "display": "Rupee +1.4% YTD",
+      "value": 0.014732,
+      "display": "Rupee +1.5% YTD",
       "tone": "good"
     },
     {
@@ -31,22 +31,22 @@
     {
       "key": "fbr_gap",
       "label": "FBR collection vs target, fiscal year to date",
-      "value": -232.0,
-      "display": "−Rs232.0bn",
+      "value": -486.0,
+      "display": "−Rs486.0bn",
       "tone": "bad"
     },
     {
       "key": "res_gap",
       "label": "SBP reserves, gap to end-December goal",
-      "value": 0.4494,
-      "display": "$0.45bn to go",
+      "value": 0.3052,
+      "display": "$0.31bn to go",
       "tone": "neutral"
     },
     {
       "key": "fbr_share",
       "label": "Share of this fiscal year's FBR target collected",
-      "value": 0.329665,
-      "display": "33.0%",
+      "value": 0.428197,
+      "display": "42.8%",
       "tone": "neutral"
     }
   ],
@@ -117,11 +117,11 @@
     },
     {
       "key": "sbp_res",
-      "change": 0.7029,
+      "change": 0.1442,
       "direction": "up",
       "tone": "good",
-      "display": "$703m w/w",
-      "title": "Up $703m w/w: better for the economy"
+      "display": "$144m w/w",
+      "title": "Up $144m w/w: better for the economy"
     },
     {
       "key": "ca_fytd",
